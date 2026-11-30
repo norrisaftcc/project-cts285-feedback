@@ -1,0 +1,49 @@
+name: Course feedback
+description: Tell us what was confusing, what could be simpler, or what needs more explanation.
+title: "[Module ?] Page or item title"
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not post grades, passwords, tokens, or classmates' names.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Module and page or item title. Add the step if the page is long.
+      placeholder: "M5.3 - Run Your First Flask App in Codespaces, step 2"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback
+      options:
+        - Confusing
+        - Could be simpler
+        - Needs more explanation
+        - Wrong or out of date
+        - Missing
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got or did not understand.
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: What it cost
+      description: Time lost, a wrong turn, a question you had to ask.
+  - type: textarea
+    id: change
+    attributes:
+      label: One change
+      description: Simplify it, explain it more, move it, split it, or remove it. Say which.
+    validations:
+      required: true
